@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+    <html>
+        <head>
+            <meta charset="UTF-8">
+            <title>Formularios</title>
+            <style>
+                body {
+                    font-family: Arial, sans-serif;
+                    margin: 20px;
+                    background-color: #e6e6e6;
+                }
+                h1 {
+                    color: #333;
+                }
+                p {
+                    color: #333;
+                }
+            </style>
+        </head>
+        <body>
+            <h1>Formularios</h1>
+            <p>Los formularios, son aquellos que nos permiten rellenar campos, bien sea para contactarnos con el dueño de la página web, o para dejar un comentario</p>
+            <ul>
+                <li><strong>fieldset</strong>: esta etiqueta nos sirve para encerrar nuestro formulario y separarlo de una forma visual</li>
+                <li><strong>input</strong>: es aquel que nos permite definir componentes de entrada, donde interactuará el visitante de la página</li>
+                <li><strong>label</strong>: es aquel que representa una etiqueta para un input, puede ser el titulo que dice "Rellena aquí"</li>
+                <li><strong>form</strong>: es otra etiqueta de encapsulamiento para encerrar nuestros inputs y labels</li>
+            </ul>
+            <h1>Formulario de ejemplo:</h1>
+            <p>Si deseas ponerte en contacto con nosotros, por favor completa el siguiente formulario:</p>
+            <fieldset>
+                <form>
+                    <label for="nombre">Nombre:</label><br>
+                    <input type="text" id="nombre" name="nombre" required><br><br>
+                    <label for="apellidos">Apellidos:</label><br>
+                    <input type="text" id="apellidos" name="apellidos" required><br><br>
+                    <label for="telefono">Teléfono:</label><br>
+                    <input type="telNo" id="telefono" name="telefono" required><br><br>
+                     <label for="fecha">Fecha de nacimiento:</label><br>
+                     <input type="date" id="fecha" name="fecha" required><br><br>
+                    <label for="email">Correo electrónico:</label><br>
+                    <input type="email" id="email" name="email" required><br><br>
+                    <label for="mensaje">Mensaje:</label><br>
+                    <textarea id="mensaje" name="mensaje" rows="4" cols="50" required></textarea><br><br>
+                    <input type="submit" value="Enviar">
+                </form>
+            </fieldset><br/>
+            <button onclick="window.location.href='blog-felix-apuntes.html'">Volver al inicio</button>
+        </body>
+    </html>
